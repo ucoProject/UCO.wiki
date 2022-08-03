@@ -4,9 +4,34 @@
 	* Ability to represent location by administrative address
 	* Ability to represent location by geospatial coordinates
 	* Ability to support different forms of administrative address or geospatial coordinates
+```json
+{
+  "@graph": [
+    {
+      "@id": "kb:location1",
+      "@type": "uco-location:Location",
+      "uco-core:name": "White House",
+      "uco-core:hasFacet": [
+        {
+          "@type": "location:LatLongCoordinatesFacet",
+          "uco-location:latitude": "38.897957",
+          "uco-location:longitude": "-77.036560"
+        },
+        {
+          "@type": "location:SimpleAddressFacet",
+          "uco-location:street": "1600 Pennsylvania Avenue NW",
+          "uco-location:locality": "Washington, DC",
+          "uco-location:country": "USA",
+          "uco-location:postalCode": "20500"
+        }
+      ]
+    }
+  ]
+}
+```
+*
 	* Ability to represent position
-	* _Ability to represent geolocation geometries_
-		_* Line, Circle, box, polygon_
+	* _Ability to represent geolocation geometries (Line, Circle, box, polygon)_
 	* Ability to represent precision of coordinates
 	* _Ability to represent location certainty (accuracy rather than precision)_
 * Required scenarios for relating location
